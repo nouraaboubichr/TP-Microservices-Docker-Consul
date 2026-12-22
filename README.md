@@ -68,9 +68,12 @@ Le volume mysql_data préserve les données. docker compose down -v efface le vo
 ## 7. Captures à réaliser
 Structure, Dockerfiles, docker build, docker compose ps, Consul UI et les 3 services passing, phpMyAdmin avec les deux bases, appels Gateway, logs après restart.
 Aucune capture de conteneurs démarrés n'est incluse : le démarrage Docker doit être testé sur la machine du TP.
+<img width="344" height="109" alt="image" src="https://github.com/user-attachments/assets/489946dc-7302-4753-a34e-d3dc16424fba" />
+<img width="410" height="104" alt="image" src="https://github.com/user-attachments/assets/09fba125-66e1-4352-a4e3-c3c496161505" />
+<img width="492" height="109" alt="image" src="https://github.com/user-attachments/assets/d716d79c-2c81-4806-9df6-ede0c0a97c9b" />
+<img width="322" height="154" alt="image" src="https://github.com/user-attachments/assets/a231480d-2929-47dd-bb07-e492596a1798" />
 
-## Adaptations de l'énoncé
-Les trois sources autonomes ont été créées pour reproduire l'architecture pédagogique, aucun dépôt source spécifique n'ayant été fourni pour ce lab.
-Le COPY --from=builder corrige le Dockerfile initial ; les images Maven/JRE sont fixées à Java 17.
-Le nom d'image Consul est hashicorp/consul:1.15.4 ; MySQL est fixé à 8.0. Compose attend MySQL et Consul sains au lieu d'un simple démarrage de conteneur.
-Gateway ne dépend pas de MySQL : seuls Client et Voiture y accèdent.
+
+
+
+
